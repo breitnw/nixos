@@ -80,11 +80,11 @@
           ),
           (
             kind: Property(Status(ConsumeV2(
-              oneshot_label: " 💩",
+              oneshot_label: " 🐟️",
               oneshot_style: (fg: "magenta"),
-              on_label: " 💩",
+              on_label: " 🐟️",
               on_style: (fg: "gray"),
-              off_label: " 💩",
+              off_label: " 🐟️",
               off_style: (fg: "dark_gray"),
             ))),
             style: (fg: "dark_gray")
