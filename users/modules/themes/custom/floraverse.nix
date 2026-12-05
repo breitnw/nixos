@@ -23,6 +23,6 @@
       base0F = "#320016";
     };
   };
-  modules.fastfetch.image = ../../programs/fastfetch/images/15.jpg;
+  modules.fastfetch.image = ../../programs/fastfetch/images/izmi/dark/003_IMG_8917.jpg;
   modules.desktops.niri.wallpaper = ../../desktops/wallpapers/DSCN0737.JPG;
 }

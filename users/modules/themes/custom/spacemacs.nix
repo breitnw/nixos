@@ -1,3 +1,3 @@
 {...}: {
-  modules.fastfetch.image = ../../programs/fastfetch/images/28.jpg;
+  modules.fastfetch.image = ../../programs/fastfetch/images/6.jpg;
 }

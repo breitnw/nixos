@@ -26,7 +26,7 @@
   # set emacs theme
   modules.doom.theme = "doom-solarized-light";
 
-  modules.fastfetch.image = ../../programs/fastfetch/images/1.jpg;
+  modules.fastfetch.image = ../../programs/fastfetch/images/izmi/light/002_IMG_8915.jpg;
 
   # utils.fonts.xorg.primary = lib.mkForce {
   #   family = "creep";
