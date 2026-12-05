@@ -10,7 +10,7 @@
 
   # Desktop support
   modules.desktops.xorg.enable = true;
-  modules.desktops.wayland.enable = true;
+  modules.desktops.wayland.enable = false;
 
   # Configure users
   users.mutableUsers = false;
@@ -40,6 +40,10 @@
     # vial
     pkgs.vial
   ];
+
+  # needed for bambu-studio
+  # see https://github.com/NixOS/nixpkgs/issues/498307
+  services.flatpak.enable = true;
 
   # Configure system packages
   # STYLE: This should only contain packages necessary for commands/services
