@@ -24,7 +24,7 @@
       enable = true;
       settings = {
         logo = {
-          source = lib.mkDefault (crop "9:16" config.modules.fastfetch.image); # so that we can customize per-theme
+          source = lib.mkDefault (crop "2:3" config.modules.fastfetch.image); # so that we can customize per-theme
           type = "sixel";
           height = 14;
           padding = {
