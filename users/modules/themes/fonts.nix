@@ -47,6 +47,10 @@ in {
       # seems to struggle with bitmap fonts
       xorg = {
         primary = {
+          # family = "Cozette";
+          # weight = "Regular";
+          # size = 11;
+          # package = pkgs.cozette;
           family = "Terminus";
           weight = "Regular";
           size = 11;
@@ -59,6 +63,10 @@ in {
           package = pkgs.creep;
         };
         monospace = {
+          # family = "Cozette";
+          # weight = "Regular";
+          # size = 11;
+          # package = pkgs.cozette;
           family = "Terminus";
           weight = "Regular";
           size = 11;
